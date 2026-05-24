@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37203.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CasinoInConsole", "CasinoInConsole\CasinoInConsole.csproj", "{2DDCD5DF-BD79-45B3-9C2E-EE3F50ACE1A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2DDCD5DF-BD79-45B3-9C2E-EE3F50ACE1A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DDCD5DF-BD79-45B3-9C2E-EE3F50ACE1A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DDCD5DF-BD79-45B3-9C2E-EE3F50ACE1A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DDCD5DF-BD79-45B3-9C2E-EE3F50ACE1A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2453D35F-5FC2-4D6B-83C8-0D8226808D91}
+	EndGlobalSection
+EndGlobal
